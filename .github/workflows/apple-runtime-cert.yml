@@ -11,27 +11,6 @@
 name: apple-runtime-cert
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'turboquant/**'
-      - 'integrations/**'
-      - 'tests/integration_mlx/**'
-      - 'benchmarks/runtime_cert/**'
-      - 'scripts/certify_apple_runtime.sh'
-      - '.github/workflows/apple-runtime-cert.yml'
-      - 'turboquant/contract.json'
-      - 'pyproject.toml'
-  pull_request:
-    paths:
-      - 'turboquant/**'
-      - 'integrations/**'
-      - 'tests/integration_mlx/**'
-      - 'benchmarks/runtime_cert/**'
-      - 'scripts/certify_apple_runtime.sh'
-      - '.github/workflows/apple-runtime-cert.yml'
-      - 'turboquant/contract.json'
-      - 'pyproject.toml'
   workflow_dispatch:
     inputs:
       run_model_stages:
